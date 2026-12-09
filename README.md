@@ -24,7 +24,9 @@ Bacharelado em Ciência da Computação concluído na **FAESA** (Vitória – ES
 ### Destaque
 
 **Chatbot com LLM e RAG para agência de estágios (TCC)**
+
 Microsserviço de IA em Python que responde dúvidas sobre vagas e processos seletivos com base nos documentos e no banco de dados reais da agência, usando RAG para reduzir alucinações. Inclui extração e vetorização de PDFs, busca semântica e API REST integrada a um sistema web em PHP.
+
 `Python` `FastAPI` `LangChain` `OpenAI` `ChromaDB` `MySQL/SQLAlchemy`
 
 ### Contato
