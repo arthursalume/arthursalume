@@ -1,16 +1,32 @@
-## Hi there 👋
+# Arthur Salume Sobral
 
-<!--
-**arthursalume/arthursalume** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bacharelado em Ciência da Computação concluído na **FAESA** (Vitória – ES, 2026). Trabalho com **Python, SQL e IA aplicada** e estou direcionando minha carreira para **Análise de Dados**: transformar dados brutos em informações que ajudem na tomada de decisão.
 
-Here are some ideas to get you started:
+### Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Curso de Ciência da Computação concluído em 2026, com TCC aprovado
+- Aprovado no Concurso Público Banestes 2024 – Analista de TI (Desenvolvimento de Sistemas)
+- Experiência em suporte técnico de TI na Secretaria de Estado da Educação do ES (redes, hardware e atendimento a usuários)
+- Aberto a freelas e oportunidades em análise de dados, Python e IA
+
+### Tecnologias
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### Destaque
+
+**Chatbot com LLM e RAG para agência de estágios (TCC)**
+Microsserviço de IA em Python que responde dúvidas sobre vagas e processos seletivos com base nos documentos e no banco de dados reais da agência, usando RAG para reduzir alucinações. Inclui extração e vetorização de PDFs, busca semântica e API REST integrada a um sistema web em PHP.
+`Python` `FastAPI` `LangChain` `OpenAI` `ChromaDB` `MySQL/SQLAlchemy`
+
+### Contato
+
+[LinkedIn](https://www.linkedin.com/in/arthursalume)
