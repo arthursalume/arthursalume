@@ -21,7 +21,7 @@ Bacharelado em Ciência da Computação concluído na **FAESA** (Vitória – ES
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-### Destaque
+### Projetos
 
 **[Chatbot com LLM e RAG para agência de estágios (TCC)](https://github.com/arthursalume/chatbot-rag-estagios)**
 
@@ -30,6 +30,18 @@ Microsserviço de IA em Python que responde dúvidas sobre vagas e processos sel
 Na avaliação do TCC, acertou 96,7% das perguntas sobre editais reais, contra 20% do GPT-4o-mini sem RAG.
 
 `Python` `FastAPI` `LangChain` `OpenAI` `ChromaDB` `MySQL/SQLAlchemy`
+
+**[Previsão de preços de imóveis](https://github.com/arthursalume/previsao-precos-imoveis)**
+
+Análise exploratória e comparação de 6 modelos de machine learning com validação cruzada nos dados do Kaggle House Prices. O melhor modelo (Lasso) erra em média 7,9% do preço, com R² de 0,93.
+
+`Python` `pandas` `scikit-learn` `Matplotlib` `Jupyter`
+
+**[Compilador Slang](https://github.com/arthursalume/compilador-slang)**
+
+Front-end de compilador em C: analisador léxico, parser descendente recursivo e árvore sintática, com 25 testes automatizados.
+
+`C` `CMake`
 
 ### Contato
 
